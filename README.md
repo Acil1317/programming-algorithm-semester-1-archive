@@ -1,25 +1,22 @@
-# 🚀 Programming & Algorithm - Semester 1 Archive
+# Arsip Coding Algoritma & Pemrograman - Semester 1
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+Isi repo ini adalah kumpulan tugas sama latihan coding pas gue masih di Semester 1 di **IT PLN**. Semuanya pake bahasa C++. 
 
-This repository is a digital archive of my coding journey during the 1st semester at **IT PLN**. It contains various exercises and assignments focusing on logic building and fundamental algorithms using C++.
+Tujuannya buat dokumentasi pribadi aja biar kode-kode pas awal belajar gak ilang gitu aja dan bisa diliat lagi nanti kalau butuh.
 
-## 📁 What's Inside?
-Inside this repository, you'll find:
-* **Basic Logic:** If-Else conditions and switch cases.
-* **Loops:** Implementation of `for`, `while`, and `do-while` (including those cool triangle patterns!).
-* **Math Operators:** Basic calculation tools and formulas.
-* **Lab Reports:** Official laboratory assignments (AP1).
+## Apa aja isinya?
+Di sini ada macem-macem, dari yang paling dasar banget sampe yang lumayan bikin pusing:
+* **Logika Dasar:** Mainan If-Else sama Switch Case buat nentuin kondisi.
+* **Looping:** Tugas-tugas bikin pola segitiga, perulangan angka, dsb (pake for & while).
+* **Operator:** Itung-itungan rumus matematika dasar di C++.
+* **Laporan Praktikum:** File-file tugas lab Alpro 1 (AP1).
 
-## 🛠️ Tools Used
-* **Language:** C++
-* **Compiler:** MinGW / GCC
-* **Editor:** Visual Studio Code / Dev C++
-* **Version Control:** Git & GitHub
+## Info Teknis
+* **Bahasa:** C++
+* **Tools:** Biasanya pake Dev C++ atau VS Code buat ngetiknya.
+* **Compiler:** MinGW.
 
-## 📈 Learning Progress
-I managed to archive **27 scripts** in this initial push! Each file represents a step forward in my understanding of structured programming.
+Sekarang totalnya ada **27 file** yang udah gue upload. Bakal gue update lagi kalau nemu file lama yang belum ke-arsip.
 
 ---
-*Created with ❤️ by [Maftuh Faisal Jauhari](https://github.com/Acil1317)*
+Dibuat sama: **Maftuh Faisal Jauhari**
